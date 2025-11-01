@@ -1,0 +1,48 @@
+
+set_io -nowarn clk        35
+
+set_io -nowarn rx          6
+set_io -nowarn tx_out      9
+
+
+set_io -nowarn dot_switch_in       10 # Mapped to btn1_n
+set_io -nowarn dash_switch_in      34 # Mapped to btn2_n
+
+set_io -nowarn led_blue_n   11
+set_io -nowarn led_amber_n  37
+
+set_io -nowarn led_rgb_red_n   40
+set_io -nowarn led_rgb_green_n 41
+set_io -nowarn led_rgb_blue_n  39
+
+set_io -nowarn FLASH_SCK  15
+set_io -nowarn FLASH_SSB  16
+set_io -nowarn FLASH_IO0  14
+set_io -nowarn FLASH_IO1  17
+set_io -nowarn FLASH_IO2  12
+set_io -nowarn FLASH_IO3  13
+
+set_io -nowarn P1A1        4
+set_io -nowarn P1A2        2
+set_io -nowarn P1A3       47
+set_io -nowarn P1A4       45
+set_io -nowarn P1A7        3
+set_io -nowarn P1A8       48
+set_io -nowarn P1A9       46
+set_io -nowarn P1A10      44
+
+set_io -nowarn oled_scl     23
+set_io -nowarn oled_sda     25
+set_io -nowarn sd_spi_miso  21
+set_io -nowarn sd_spi_mosi  19
+set_io -nowarn sd_spi_cs    20
+set_io -nowarn sd_spi_sclk  18
+set_io -nowarn enc_sw       43
+set_io -nowarn enc_ch_a     26
+set_io -nowarn enc_ch_b     27
+set_io -nowarn usb_dp       31
+set_io -nowarn usb_dn       32
+set_io -nowarn usb_pu       28
+set_io -nowarn esp32_gpio4  36
+set_io -nowarn esp32_gpio16 38
+set_io -nowarn esp32_gpio17 42
